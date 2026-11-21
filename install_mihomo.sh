@@ -2209,6 +2209,7 @@ ask_cert_mode_for() {
             [[ -z "$CERT_SNI" ]] && CERT_SNI=$def_sni
             ;;
     esac
+    return 0
 }
 
 ss_key_len() {
